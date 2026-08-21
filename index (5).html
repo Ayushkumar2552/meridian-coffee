@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Meridian Coffee Roasters — Small-batch, single-origin</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600;1,9..144,500&family=Work+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a href="#top" class="logo">Meridian</a>
+    <nav class="site-nav" aria-label="Primary">
+      <a href="#origins">Origins</a>
+      <a href="#process">Process</a>
+      <a href="#beans">Beans</a>
+      <a href="#visit">Visit</a>
+    </nav>
+    <a class="btn btn-ghost" href="#beans">Shop beans</a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile">
+    <a href="#origins">Origins</a>
+    <a href="#process">Process</a>
+    <a href="#beans">Beans</a>
+    <a href="#visit">Visit</a>
+    <a class="btn btn-primary" href="#beans">Shop beans</a>
+  </nav>
+</header>
+
+<main id="main">
+
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <div class="hero-copy">
+        <p class="eyebrow">Roasting since 2019 — Pune, India</p>
+        <h1>We chase the <em>first crack</em><br>and stop right there.</h1>
+        <p class="hero-lede">Meridian roasts in batches of twelve kilos, logs every curve, and ships within
+          three days of roasting. No blends chasing consistency — every bag names its farm.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#beans">Shop this week's roast</a>
+          <a class="btn btn-text" href="#process">See how we roast &darr;</a>
+        </div>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <svg viewBox="0 0 460 360" class="roast-curve" role="img" aria-label="Roast temperature curve">
+          <line x1="40" y1="300" x2="440" y2="300" class="axis"></line>
+          <line x1="40" y1="20" x2="40" y2="300" class="axis"></line>
+          <text x="40" y="316" class="axis-label">CHARGE</text>
+          <text x="215" y="316" class="axis-label">FIRST CRACK</text>
+          <text x="400" y="316" class="axis-label">DROP</text>
+          <path d="M40,300 C120,300 150,150 220,130 C280,115 340,90 440,60" class="curve-line"></path>
+          <circle cx="220" cy="130" r="5" class="curve-point"></circle>
+          <circle cx="440" cy="60" r="5" class="curve-point curve-point-end"></circle>
+          <text x="230" y="120" class="curve-note">9:42 — 196°C</text>
+        </svg>
+        <p class="visual-caption">Actual roast log, Ethiopia Guji · Lot 14</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ORIGINS -->
+  <section class="origins" id="origins">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Where it comes from</p>
+        <h2>Three farms, three seasons, no filler.</h2>
+      </div>
+      <div class="origin-grid">
+        <article class="origin-card">
+          <p class="origin-code">ET · GUJI</p>
+          <h3>Ethiopia, Guji Zone</h3>
+          <p>Heirloom varietals grown at 2,100m. Washed, then dried slow on raised beds
+            for eleven days. Notes of bergamot and stone fruit.</p>
+        </article>
+        <article class="origin-card">
+          <p class="origin-code">CO · HUILA</p>
+          <h3>Colombia, Huila</h3>
+          <p>A single family farm we've bought from since 2020. Castillo variety,
+            honey-processed. Notes of dark caramel and orange peel.</p>
+        </article>
+        <article class="origin-card">
+          <p class="origin-code">IN · CHIKMAGALUR</p>
+          <h3>India, Chikmagalur</h3>
+          <p>Shade-grown under native rosewood canopy. Natural process. Notes of
+            jaggery, cardamom, and a low, woody finish.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section class="process" id="process">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">How we roast</p>
+        <h2>Four stages. Same order, every batch.</h2>
+      </div>
+      <ol class="process-list">
+        <li class="process-step">
+          <span class="step-num">01</span>
+          <div>
+            <h3>Green intake</h3>
+            <p>Beans are cupped and weighed within 48 hours of arrival. Anything
+              uneven gets rejected before it reaches the drum.</p>
+          </div>
+        </li>
+        <li class="process-step">
+          <span class="step-num">02</span>
+          <div>
+            <h3>Charge &amp; develop</h3>
+            <p>Drum charged at 180°C. We track bean temperature every fifteen seconds
+              and adjust gas by hand — no auto-profiles.</p>
+          </div>
+        </li>
+        <li class="process-step">
+          <span class="step-num">03</span>
+          <div>
+            <h3>First crack &amp; drop</h3>
+            <p>We drop within ninety seconds of first crack for washed lots, longer
+              for naturals. The curve above is logged for every bag.</p>
+          </div>
+        </li>
+        <li class="process-step">
+          <span class="step-num">04</span>
+          <div>
+            <h3>Rest &amp; bag</h3>
+            <p>Beans rest 48 hours to de-gas, then go into valve bags with the roast
+              date, not a "best before" guess.</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- BEANS -->
+  <section class="beans" id="beans">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">This week's lineup</p>
+        <h2>Three bags, roasted Tuesday.</h2>
+      </div>
+      <div class="bean-grid">
+        <article class="bean-card">
+          <div class="bean-card-top">
+            <p class="origin-code">ET · GUJI</p>
+            <p class="bean-price">₹640</p>
+          </div>
+          <h3>Guji Lot 14</h3>
+          <p>Bergamot, peach, black tea. Light roast, washed.</p>
+          <a class="btn btn-outline" href="#">Add to bag</a>
+        </article>
+        <article class="bean-card">
+          <div class="bean-card-top">
+            <p class="origin-code">CO · HUILA</p>
+            <p class="bean-price">₹580</p>
+          </div>
+          <h3>Huila Reserve</h3>
+          <p>Dark caramel, orange peel, walnut. Medium roast, honey.</p>
+          <a class="btn btn-outline" href="#">Add to bag</a>
+        </article>
+        <article class="bean-card">
+          <div class="bean-card-top">
+            <p class="origin-code">IN · CHIKMAGALUR</p>
+            <p class="bean-price">₹520</p>
+          </div>
+          <h3>Chikmagalur Shade</h3>
+          <p>Jaggery, cardamom, low woody finish. Medium-dark, natural.</p>
+          <a class="btn btn-outline" href="#">Add to bag</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- VISIT / CONTACT -->
+  <section class="visit" id="visit">
+    <div class="wrap visit-inner">
+      <div>
+        <p class="eyebrow">Visit the roastery</p>
+        <h2>Come watch a batch drop.</h2>
+        <p class="hero-lede">We roast Tuesdays and Fridays, 10am–1pm. Walk in, or write
+          ahead and we'll save you a stool by the drum.</p>
+        <dl class="visit-details">
+          <div><dt>Address</dt><dd>14 Koregaon Park Lane, Pune 411001</dd></div>
+          <div><dt>Roast days</dt><dd>Tue &amp; Fri, 10:00–13:00</dd></div>
+          <div><dt>Write to us</dt><dd>hello@meridianroasters.in</dd></div>
+        </dl>
+      </div>
+      <form class="visit-form" aria-label="Join the mailing list">
+        <label for="email">Get next week's lineup</label>
+        <div class="form-row">
+          <input type="email" id="email" name="email" placeholder="you@email.com" required>
+          <button type="submit" class="btn btn-primary">Notify me</button>
+        </div>
+        <p class="form-note">One email a week. Unsubscribe anytime.</p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <a href="#top" class="logo">Meridian</a>
+    <nav aria-label="Footer">
+      <a href="#origins">Origins</a>
+      <a href="#process">Process</a>
+      <a href="#beans">Beans</a>
+      <a href="#visit">Visit</a>
+    </nav>
+    <p class="footer-note">&copy; 2026 Meridian Coffee Roasters, Pune.</p>
+  </div>
+</footer>
+
+<script>
+  const toggle = document.querySelector('.nav-toggle');
+  const mobileNav = document.querySelector('.mobile-nav');
+  toggle.addEventListener('click', () => {
+    const isOpen = mobileNav.classList.toggle('is-open');
+    toggle.setAttribute('aria-expanded', String(isOpen));
+    toggle.classList.toggle('is-active', isOpen);
+  });
+  mobileNav.querySelectorAll('a').forEach(link => {
+    link.addEventListener('click', () => {
+      mobileNav.classList.remove('is-open');
+      toggle.setAttribute('aria-expanded', 'false');
+      toggle.classList.remove('is-active');
+    });
+  });
+</script>
+
+</body>
+</html>
